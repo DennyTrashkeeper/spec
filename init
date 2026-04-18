@@ -1,3 +1,4 @@
+#!/usr/bin/env bash
 packs_init=~/.config/spec/packs
 symbols_init=^\s*($|#)
 grep -vE "$symbols_init" "$packs_init" | xargs -r sudo apt install -y
